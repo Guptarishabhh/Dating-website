@@ -1,0 +1,214 @@
+#mynav{
+	background:linear-gradient(135deg, #3b155f, #6a1b9a);
+}
+#mynav .nav-link{
+	background:darkblue;
+	margin:5px;
+	font-weight:bold;
+	padding:8px 10px;
+	border-radius:10px;
+}
+#mynav #alogin,#mynav #areg{
+	margin:0px;
+	border-radius:0px;
+	background:darkred;
+	border:1px solid #fff;
+}
+#mynav #alogin .nav-link,#mynav #areg .nav-link{
+	background:darkred;
+}
+.stat-box{
+	background:blue;
+	text-align:center;
+	padding:10px;
+}
+.widget{
+	box-shadow: 0 0 10px rgba(136, 136, 136, 0.1);
+    border-radius: 4px;
+	background:aliceblue;
+}
+.image_outer_container{
+       	margin-top: auto;
+       	margin-bottom: auto;
+       	border-radius: 50%;
+       	position: relative;
+       }
+
+       .image_inner_container{
+       	border-radius: 50%;
+       	padding: 5px;
+        background: #833ab4; 
+        background: -webkit-linear-gradient(to bottom, #fcb045, #fd1d1d, #833ab4); 
+        background: linear-gradient(to bottom, #fcb045, #fd1d1d, #833ab4);
+       }
+       .image_inner_container img{
+       	height: 200px;
+       	width: 200px;
+       	border-radius: 50%;
+       	border: 5px solid white;
+       }
+
+       .image_outer_container .green_icon{
+         background-color: #4cd137;
+         position: absolute;
+         right: 30px;
+         bottom: 10px;
+         height: 30px;
+         width: 30px;
+         border:5px solid white;
+         border-radius: 50%;
+       }
+
+#bg-dark {
+	
+}
+
+#rowpy-5 {
+	background-image: url("images/bg.jpg");
+} 
+
+#mem:hover{
+	transition:1s;
+	box-shadow:0px 1px 5px 10px red;
+}
+#mem2:hover{
+	transition:1s;
+	box-shadow:0px 1px 5px 10px red;
+}
+#mem3:hover{
+	transition:1s;
+	box-shadow:0px 1px 5px 10px red;
+}
+.section-header h4 {
+    color: #fff;
+    margin-top: -8px;
+}
+.section-header h2 {
+    color: #fff;
+    margin-top: 2px;
+}
+.form-control{
+	background:#3c1561;
+	color:#fff;
+}
+.form-control:focus {
+  color:#000;
+  outline: 2px solid blue;
+  background-color: #f0f8ff;
+}
+
+
+.form-group{
+	color:#ffffff;
+	text-decoration:underline;
+}
+
+/* Main Card Background */
+#b1 {
+    background: #391965;
+    transition: 0.4s ease;
+}
+
+/* Hide image overflow */
+.lab-thumb {
+    overflow: hidden;
+}
+
+/* Image animation */
+#img1 {
+    transition: 0.4s ease;
+}
+
+/* Hover Effects */
+#b1:hover button {
+    background: red;
+    color: white;
+    box-shadow: 0px 5px 5px white;
+}
+
+#b1:hover #he1 {
+    color: red;
+}
+
+#b1:hover #img1 {
+    transform: scale(1.2) rotate(8deg);
+}
+
+/* Main Card Background */
+#b2 {
+    background: #391965;
+    transition: 0.4s ease;
+}
+
+/* Hide image overflow */
+.lab-thumb {
+    overflow: hidden;
+}
+
+/* Image animation */
+#img2 {
+    transition: 0.4s ease;
+}
+
+/* Hover Effects */
+#b2:hover button {
+    background: red;
+    color: white;
+    box-shadow: 0px 5px 5px white;
+}
+
+#b2:hover #he2 {
+    color: red;
+}
+
+#b2:hover #img2 {
+    transform: scale(1.2) rotate(8deg);
+}
+
+/* Main Card Background */
+#b3 {
+    background: #391965;
+    transition: 0.4s ease;
+}
+
+/* Hide image overflow */
+.lab-thumb {
+    overflow: hidden;
+}
+
+/* Image animation */
+#img3 {
+    transition: 0.4s ease;
+}
+
+/* Hover Effects */
+#b3:hover button {
+    background: red;
+    color: white;
+    box-shadow: 0px 5px 5px white;
+}
+
+#b3:hover #he3 {
+    color: red;
+}
+
+#b3:hover #img3 {
+    transform: scale(1.2) rotate(8deg);
+}
+
+#searchhints{
+list-style:none;
+background:yellow;
+padding:3px;
+min-width:200px;
+position:absolute;
+top:40px;
+z-index:99;
+display:none;
+}
+#searchhints li{
+	border-bottom:1px solid #fff;
+}
+
+
+
